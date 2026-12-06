@@ -26,11 +26,15 @@ $ echo $STATUS
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,php,python,nodejs,react,mysql,docker,linux,git,github,vscode" />
 </p>
+
 <h3 align="center">GitHub Stats</h3>
-<h3 align="center">GitHub Stats</h3>
+
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dearichxx&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dearichxx&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dearichxx&theme=tokyonight" alt="Profile Details" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dearichxx&theme=tokyonight" alt="Repos Per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dearichxx&theme=tokyonight" alt="Most Commit Language" />
 </p>
 
 <p align="center">
