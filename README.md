@@ -37,10 +37,6 @@ $ echo $STATUS
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dearichxx&theme=tokyonight" alt="Most Commit Language" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dearichxx&theme=react-dark&hide_border=true" width="100%" />
-</p>
-
 <h3 align="center">Connect with me</h3>
 
 <p align="center">
