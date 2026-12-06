@@ -26,12 +26,11 @@ $ echo $STATUS
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,php,python,nodejs,react,mysql,docker,linux,git,github,vscode" />
 </p>
-
 <h3 align="center">GitHub Stats</h3>
-
+<h3 align="center">GitHub Stats</h3>
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dearichxx&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?dearichxx=dearichxx&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dearichxx&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dearichxx&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
